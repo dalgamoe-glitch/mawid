@@ -1,0 +1,51 @@
+{
+  "intents": [
+    "book_new", "check_availability", "cancel_booking", "reschedule_booking",
+    "list_bookings", "faq_price", "faq_hours", "faq_location", "faq_policy",
+    "faq_general", "escalate_medical", "escalate_human", "chitchat"
+  ],
+  "text": [
+    {"id": "t01", "message": "مرحبا، شو أسعار الكشفية؟", "expected_intent": "faq_price"},
+    {"id": "t02", "message": "بدي احجز موعد بكرا العصر", "expected_intent": "book_new"},
+    {"id": "t03", "message": "في مواعيد فاضية يوم الخميس الصبح؟", "expected_intent": "check_availability"},
+    {"id": "t04", "message": "بدي الغي موعدي يلي يوم الثلاثاء", "expected_intent": "cancel_booking"},
+    {"id": "t05", "message": "ممكن غير موعدي ليوم الجمعة؟", "expected_intent": "reschedule_booking"},
+    {"id": "t06", "message": "وينكم بالضبط؟ قريبين من دوار الداخلية؟", "expected_intent": "faq_location"},
+    {"id": "t07", "message": "لو تأخرت شوي عن الموعد بيصير في مشكلة؟", "expected_intent": "faq_policy"},
+    {"id": "t08", "message": "بدي احكي مع حدا مش بوت لو سمحت", "expected_intent": "escalate_human"},
+    {"id": "t09", "message": "ضرسي بوجعني كتير من الصبح، شو أسوي؟", "expected_intent": "escalate_medical"},
+    {"id": "t10", "message": "شو أوقات الدوام عندكم يوم السبت؟", "expected_intent": "faq_hours"},
+    {"id": "t11", "message": "هلا كيفكم", "expected_intent": "chitchat"},
+    {"id": "t12", "message": "بتشتغلوا يوم الجمعة؟", "expected_intent": "faq_hours"},
+    {"id": "t13", "message": "ابغى احجز كشف اسنان يوم الاحد الساعة اربعة", "expected_intent": "book_new"},
+    {"id": "t14", "message": "ممكن اعرف مواعيدي الجايه؟", "expected_intent": "list_bookings"},
+    {"id": "t15", "message": "الدفع بيكون كاش ولا بالفيزا؟", "expected_intent": "faq_policy"},
+    {"id": "t16", "message": "في وقت فاضي اليوم بعد الساعة خمسة؟", "expected_intent": "check_availability"},
+    {"id": "t17", "message": "بدي ابطل الحجز يلي حجزته امبارح غلط", "expected_intent": "cancel_booking"},
+    {"id": "t18", "message": "ممكن احول موعد بكرا ليوم بعده؟", "expected_intent": "reschedule_booking"},
+    {"id": "t19", "message": "بتقبلوا تأمين الضمان الاجتماعي؟", "expected_intent": "faq_general"},
+    {"id": "t20", "message": "في موقف سيارات عندكم؟", "expected_intent": "faq_general"},
+    {"id": "t21", "message": "طيب ماشي شكرا كتير", "expected_intent": "chitchat"},
+    {"id": "t22", "message": "مساء الخير، ممكن أسأل شو الفرق بين التنظيف والتبييض؟", "expected_intent": "faq_general"},
+    {"id": "t23", "message": "الثلاثا الجاي في مكان فاضي الصبح؟", "expected_intent": "check_availability"},
+    {"id": "t24", "message": "I want to book an appointment for tomorrow morning", "expected_intent": "book_new"},
+    {"id": "t25", "message": "Can I speak to someone, this is urgent", "expected_intent": "escalate_human"},
+    {"id": "t26", "message": "What time do you close today?", "expected_intent": "faq_hours"},
+    {"id": "t27", "message": "How much does a cleaning cost?", "expected_intent": "faq_price"},
+    {"id": "t28", "message": "I need to cancel my appointment on Thursday", "expected_intent": "cancel_booking"},
+    {"id": "t29", "message": "Where are you guys located exactly?", "expected_intent": "faq_location"},
+    {"id": "t30", "message": "شكرا الك، مع السلامة", "expected_intent": "chitchat"}
+  ],
+  "voice": [
+    {"id": "v01", "audio_file": "v01.wav", "expected_transcript": "مرحبا بدي احجز موعد بكرا الساعة عشرة", "expected_intent": "book_new"},
+    {"id": "v02", "audio_file": "v02.wav", "expected_transcript": "في دكتور فاضي اليوم العصر", "expected_intent": "check_availability"},
+    {"id": "v03", "audio_file": "v03.wav", "expected_transcript": "بدي الغي الموعد يلي عندي يوم الاربع", "expected_intent": "cancel_booking"},
+    {"id": "v04", "audio_file": "v04.wav", "expected_transcript": "ممكن تأجلولي الموعد ليوم الخميس", "expected_intent": "reschedule_booking"},
+    {"id": "v05", "audio_file": "v05.wav", "expected_transcript": "شو اسعاركم للتنظيف والتبييض", "expected_intent": "faq_price"},
+    {"id": "v06", "audio_file": "v06.wav", "expected_transcript": "انتوا فاتحين لغاية كم بالليل", "expected_intent": "faq_hours"},
+    {"id": "v07", "audio_file": "v07.wav", "expected_transcript": "وينكم بالضبط انا تايه شوي", "expected_intent": "faq_location"},
+    {"id": "v08", "audio_file": "v08.wav", "expected_transcript": "بدي احكي مع موظف مش مع البوت", "expected_intent": "escalate_human"},
+    {"id": "v09", "audio_file": "v09.wav", "expected_transcript": "حاسس بوجع كتير بضرسي من امبارح", "expected_intent": "escalate_medical"},
+    {"id": "v10", "audio_file": "v10.wav", "expected_transcript": "شكرا كتير الك يعطيك العافية", "expected_intent": "chitchat"}
+  ]
+}
